@@ -21,8 +21,8 @@ Khi sử dụng Bot Trụ Sở A.C.E, người dùng đồng ý rằng:
 - Điều chỉnh gameplay, cân bằng hệ thống hoặc thay đổi cơ chế mà không cần báo trước.
 - Từ chối hỗ trợ trong các trường hợp lạm dụng hoặc cố tình phá hoại hệ thống.
 - Quyết định của đội ngũ A.C.E sẽ là quyết định cuối cùng
-Mọi tài sản, vật phẩm và dữ liệu trong Bot đều là dữ liệu ảo phục vụ mục đích giải trí và roleplay, không có giá trị quy đổi ngoài đời thực.
 
+Mọi tài sản, vật phẩm và dữ liệu trong Bot đều là dữ liệu ảo phục vụ mục đích giải trí và roleplay, không có giá trị quy đổi ngoài đời thực.
 # Chính Sách Quyền Riêng Tư — Bot Trụ Sở A.C.E
 Chính sách này giải thích cách Bot Trụ Sở A.C.E thu thập, sử dụng và bảo vệ dữ liệu người dùng trong quá trình vận hành.
 Khi tiếp tục sử dụng Bot, bạn đồng ý với các nội dung được nêu dưới đây.
