@@ -20,6 +20,7 @@ Khi sử dụng Bot Trụ Sở A.C.E, người dùng đồng ý rằng:
 - Thu hồi vật phẩm, tiền tệ hoặc dữ liệu liên quan đến hành vi gian lận.
 - Điều chỉnh gameplay, cân bằng hệ thống hoặc thay đổi cơ chế mà không cần báo trước.
 - Từ chối hỗ trợ trong các trường hợp lạm dụng hoặc cố tình phá hoại hệ thống.
+- Quyết định của đội ngũ A.C.E sẽ là quyết định cuối cùng
 Mọi tài sản, vật phẩm và dữ liệu trong Bot đều là dữ liệu ảo phục vụ mục đích giải trí và roleplay, không có giá trị quy đổi ngoài đời thực.
 
 # Chính Sách Quyền Riêng Tư — Bot Trụ Sở A.C.E
@@ -83,6 +84,7 @@ The ACE team reserves the right to:
 - Remove items, currencies, or progress obtained through unfair methods.
 - Adjust gameplay balance, mechanics, rewards, or systems without prior notice.
 - Deny support in cases involving abuse, exploitation, or malicious behavior.
+- The decision of the A.C.E team shall be final.
 
 All currencies, items, and assets within the Bot are virtual and intended solely for entertainment and roleplay purposes. They hold no real-world monetary value.
 
