@@ -58,6 +58,35 @@ Thời gian xử lý yêu cầu có thể kéo dài tối đa 7 ngày.
 Điều Khoản Sử Dụng và Chính Sách Quyền Riêng Tư có thể được cập nhật theo từng giai đoạn phát triển của Bot.
 Những thay đổi quan trọng sẽ được thông báo thông qua Bot hoặc server Discord chính thức của Trụ Sở ACE.
 
+# Dành Cho Chủ Server Và Quản Lý Server
+Mục này giải thích những gì Bot làm trong server của bạn, quyền nào được dùng vào việc gì, và cách bạn thu hồi chúng bất cứ lúc nào.
+
+### Dữ Liệu Server Được Lưu
+- ID và tên server.
+- Các thiết lập do quản lý server cấu hình: kênh hoạt động, prefix lệnh, ngôn ngữ và các tính năng được bật/tắt.
+- Số liệu hoạt động của thành viên phục vụ nhiệm vụ trong game (ví dụ: thời gian trong kênh voice, số lượt mời thành viên).
+
+### Quyền Mặc Định Và Mục Đích
+- **Gửi Tin Nhắn, Nhúng Liên Kết:** phản hồi lệnh và hiển thị bảng thông tin.
+- **Quản Lý Tin Nhắn:** chỉ dùng để xoá tin nhắn mà người tạo giveaway vừa gửi làm nội dung giveaway, giúp kênh gọn gàng.
+- **Đề Cập Tất Cả:** chỉ dùng để nhắc vai trò xét duyệt giveaway do quản lý server chọn. Bot không bao giờ nhắc @everyone hay @here.
+
+### Quyền Tuỳ Chọn (Quản Lý Server Tự Cấp Trong Bước Thiết Lập)
+- **Quản Lý Máy Chủ:** cho phép Bot đọc danh sách link mời của server để đếm số thành viên mà người chơi mời được (nhiệm vụ "Mời thành viên"). Bot chỉ đọc, không tạo, sửa hay xoá link mời nào thông qua quyền này.
+- **Di Chuyển Thành Viên:** dùng cho vật phẩm trong game có thể đưa một thành viên ra khỏi kênh voice.
+
+Không cấp các quyền này thì các tính năng còn lại vẫn hoạt động bình thường.
+
+### Link Mời Server
+- Bot **không tạo link mời** ở server thông thường. Nếu server có link tuỳ chỉnh (vanity URL), Bot chỉ hiển thị link đó.
+- Với **server đối tác** đã đồng ý hợp tác cùng ACE, Bot có thể tạo **một** link mời vĩnh viễn để giới thiệu server trong mô tả nhiệm vụ. Link này được dùng lại; Bot chỉ tạo link mới khi link cũ bị xoá trong thời gian hợp tác.
+- Khi kết thúc hợp tác, Bot không tạo thêm link mời nào. Chủ server có thể xoá link đã tạo bất cứ lúc nào trong Cài Đặt Server → Lời Mời.
+
+### Thu Hồi Và Xoá Dữ Liệu
+- Gỡ quyền tuỳ chọn trong vai trò của Bot bất cứ lúc nào.
+- Xoá Bot khỏi server để dừng mọi hoạt động.
+- Chủ server có thể yêu cầu xoá dữ liệu server qua server Discord chính thức của ACE. Thời gian xử lý tối đa 7 ngày.
+
 -----------------------------------------------------------
 
 # Terms of Service — A.C.E Headquarters Bot
@@ -130,3 +159,33 @@ Data removal requests may take up to 7 days to process.
 
 These Terms of Service and Privacy Policy may be updated as the Bot evolves.
 Major changes will be announced through the Bot and/or the official ACE Discord server.
+
+# For Server Owners and Managers
+This section explains what the Bot does in your server, why each permission is used, and how you can revoke them at any time.
+
+### Server Data We Store
+- Server ID and server name.
+- Settings configured by server managers: activity channels, command prefix, language, and enabled/disabled features.
+- Member activity statistics used for in-game missions (for example, time spent in voice channels and the number of members invited).
+
+### Default Permissions and Their Purpose
+- **Send Messages, Embed Links:** to reply to commands and display information panels.
+- **Manage Messages:** only to delete the message a giveaway creator just sent as the giveaway content, to keep the channel clean.
+- **Mention Everyone:** only to ping the giveaway verifier roles chosen by server managers. The Bot never pings @everyone or @here.
+
+### Optional Permissions (Granted Manually by Server Managers During Setup)
+- **Manage Server:** allows the Bot to read the server's invite list to count how many members a player invited (the "Invite members" mission). The Bot only reads invites; it never creates, edits or deletes invites through this permission.
+- **Move Members:** used by an in-game item that can disconnect a member from a voice channel.
+
+If these permissions are not granted, all other features keep working normally.
+
+### Server Invite Links
+- The Bot **does not create invite links** in regular servers. If a server has a vanity URL, the Bot only displays that link.
+- For **partner servers** whose owners have agreed to a partnership with ACE, the Bot may create **one** permanent invite link to feature the server in mission descriptions. This link is reused; the Bot only creates a new one if the previous link is deleted during the partnership.
+- Once the partnership ends, the Bot creates no further invites. Server owners can delete the created link at any time in Server Settings → Invites.
+
+### Revoking Access and Data Removal
+- Remove optional permissions from the Bot's role at any time.
+- Remove the Bot from your server to stop all of its activity.
+- Server owners can request deletion of server data through the official ACE Discord server. Requests may take up to 7 days to process.
+
