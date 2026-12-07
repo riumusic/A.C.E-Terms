@@ -1,4 +1,4 @@
-# 🏢 Bot Trụ Sở A.C.E — Điều Khoản & Quyền Riêng Tư
+# 🏢 A.C.E — Điều Khoản & Quyền Riêng Tư — Terms & Privacy
 
 **Ngôn ngữ / Language:** [Tiếng Việt](#tiếng-việt) · [English](#english)
 
@@ -8,12 +8,12 @@
 
 ## 📜 Điều Khoản Sử Dụng
 
-Bot Trụ Sở A.C.E (“Bot”, “Hệ Thống” hoặc “Dịch Vụ”) được vận hành và quản lý bởi đội ngũ phát triển ACE. Khi truy cập hoặc sử dụng Bot, bạn đồng ý tuân thủ toàn bộ điều khoản bên dưới.
+A.C.E (“Bot”, “Hệ Thống” hoặc “Dịch Vụ”) được vận hành và quản lý bởi đội ngũ phát triển ACE. Khi truy cập hoặc sử dụng Bot, bạn đồng ý tuân thủ toàn bộ điều khoản bên dưới.
 Nếu bạn không đồng ý với bất kỳ nội dung nào trong điều khoản này, vui lòng ngừng sử dụng Bot.
 
 ### 📋 Quy Định Chung
 
-Khi sử dụng Bot Trụ Sở A.C.E, người dùng đồng ý rằng:
+Khi sử dụng A.C.E, người dùng đồng ý rằng:
 
 - Không vi phạm các Điều Khoản này, [Điều Khoản Dịch Vụ của Discord](https://discord.com/terms) cũng như [Quy Tắc Cộng Đồng Discord](https://discord.com/guidelines) khi sử dụng Dịch Vụ.
 - Không sử dụng Bot để thực hiện các hành vi vi phạm pháp luật, phá hoại hoặc gây ảnh hưởng tiêu cực đến cộng đồng.
@@ -37,7 +37,7 @@ Mọi tài sản, vật phẩm và dữ liệu trong Bot đều là dữ liệu 
 
 ## 🔒 Chính Sách Quyền Riêng Tư
 
-Chính sách này giải thích cách Bot Trụ Sở A.C.E thu thập, sử dụng và bảo vệ dữ liệu người dùng trong quá trình vận hành.
+Chính sách này giải thích cách A.C.E thu thập, sử dụng và bảo vệ dữ liệu người dùng trong quá trình vận hành.
 Khi tiếp tục sử dụng Bot, bạn đồng ý với các nội dung được nêu dưới đây.
 
 ### 🗂️ Dữ Liệu Được Thu Thập
@@ -124,12 +124,12 @@ Những thay đổi quan trọng sẽ được thông báo thông qua Bot hoặc
 
 ## 📜 Terms of Service
 
-A.C.E Headquarters Bot (“Bot”, “System”, or “Service”) is operated and managed by the ACE development team. By accessing or using the Service, you agree to comply with the terms listed below.
+A.C.E (“Bot”, “System”, or “Service”) is operated and managed by the ACE development team. By accessing or using the Service, you agree to comply with the terms listed below.
 If you do not agree with any part of these Terms, please stop using the Bot immediately.
 
 ### 📋 General Rules
 
-By using A.C.E Headquarters Bot, you agree that you will not:
+By using A.C.E, you agree that you will not:
 
 - Violate these Terms, the [Discord Terms of Service](https://discord.com/terms) or the [Discord Community Guidelines](https://discord.com/guidelines) while using the Service.
 - Use the Bot for illegal, harmful, or disruptive activities.
@@ -153,7 +153,7 @@ All currencies, items, and assets within the Bot are virtual and intended solely
 
 ## 🔒 Privacy Policy
 
-This Privacy Policy explains how A.C.E Headquarters Bot collects, uses, and protects user information while operating the Service.
+This Privacy Policy explains how A.C.E collects, uses, and protects user information while operating the Service.
 By continuing to use the Bot, you agree to the practices described below.
 
 ### 🗂️ Information We Collect
